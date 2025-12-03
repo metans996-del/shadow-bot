@@ -1,0 +1,16 @@
+[Unit]
+Description=ShadowBot (polling)
+After=network.target
+
+[Service]
+Type=simple
+User=shadow
+WorkingDirectory=/home/shadow/shadow_bot
+ExecStart=/usr/bin/python3 app.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+
+
+
